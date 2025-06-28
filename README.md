@@ -61,3 +61,8 @@ To add these servers to Claude Code, run:
 ```bash
 claude mcp add-from-claude-desktop
 ```
+
+## Context7
+
+Bash the line below and Claude Code should now have access to context7: 
+claude mcp add --transport http context7 https://mcp.context7.com/mcp
